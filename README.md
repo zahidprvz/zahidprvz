@@ -1,38 +1,45 @@
 <h1 align="center">Zahid Parviz</h1>
-<h3 align="center">Dynamics 365 CE &amp; Power Platform Engineer · Azure Integration · Microsoft Certified (PL-200)</h3>
+<h3 align="center">Senior Software Engineer · Dynamics 365 CE, Power Platform &amp; Azure Integration</h3>
 
 <p align="center">
-  I build and integrate enterprise Microsoft business applications for US and UK clients,<br/>
-  and I am building toward AI-driven solution architecture on the Microsoft platform.
+  Senior Software Engineer at Devsinc, a Microsoft Partner. I design and build Dynamics 365 CE,<br/>
+  Power Platform and Azure solutions for US and UK organisations.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/zahidprvz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://zahidparvizweb.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/zahidprvz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://zahidparvizweb-one.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:pervaizzahid55@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=zahidprvz&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="views"/>
 </p>
 
 ---
 
 ### What I work on
 
-- **Dynamics 365 CE:** C# plugins, PCF controls, JavaScript web resources, FetchXML, SSRS/RDL, solution lifecycle management
-- **Power Platform:** model-driven, canvas, and custom-page Power Apps, 200+ Power Automate flows, Power Pages
-- **Azure integration:** Data Factory pipelines, Functions, Logic Apps, and Dual Write between Dynamics 365 CE and Finance and Operations
-- **Delivery:** CI/CD through GitHub Actions and Azure DevOps, for US and UK enterprise clients at a certified Microsoft Partner
-- **Direction:** the convergence of business applications, Azure, and AI, including Copilot Studio and agentic patterns
+- **Dynamics 365 CE:** C# plugins, PCF controls, JavaScript and TypeScript web resources, Dataverse security, FetchXML, SSRS
+- **Power Platform:** model-driven, canvas and custom-page Power Apps, Power Automate, Power Pages
+- **Azure integration:** Azure Functions, Logic Apps, Data Factory, and Dual Write between Dynamics 365 CE and Finance and Operations
+- **Delivery and ALM:** Azure DevOps pipelines, Power Platform Pipelines, GitHub Actions and PAC CLI
+- **Agentic AI:** designing AI and agent solutions on the Microsoft business applications stack
+
+### Certifications
+
+- Microsoft Certified: **Agentic AI Business Solutions Architect Expert** (AB-100), 2026
+- Microsoft Certified: **Power Platform Developer Associate** (AB-400), 2026
+- Microsoft Certified: **Power Platform Functional Consultant Associate** (PL-200), 2025
 
 ### Selected work
 
 | Repository | What it is |
 | --- | --- |
-| [CRMPluginsProject](https://github.com/zahidprvz/CRMPluginsProject) | C# plugins extending Dynamics 365 CE behavior across Sales and Customer Service |
+| [CRMPluginsProject](https://github.com/zahidprvz/CRMPluginsProject) | C# plugins extending Dynamics 365 CE behaviour across Sales and Customer Service |
 | [PowerPlatformALM-Solution](https://github.com/zahidprvz/PowerPlatformALM-Solution) | Solution lifecycle and managed-environment deployment patterns with CI/CD |
 | [PCF-Projects](https://github.com/zahidprvz/PCF-Projects) | PowerApps Component Framework controls for model-driven apps |
 | [OnDemand_Audit_Export_FetchAndExportAuditData](https://github.com/zahidprvz/OnDemand_Audit_Export_FetchAndExportAuditData) | Azure Functions that export Dynamics 365 audit data for compliance reporting |
 | [AccountEntityProcessingAzureFunction-V2](https://github.com/zahidprvz/AccountEntityProcessingAzureFunction-V2) | Azure Functions processing Dataverse account data |
 | [WebAppIntegration](https://github.com/zahidprvz/WebAppIntegration) | Custom web integration surfaced inside Dynamics 365 CE |
+
+Case studies from client work (described by sector, no client names) are on the [portfolio](https://zahidparvizweb-one.vercel.app/work).
 
 ### Stack
 
@@ -44,15 +51,10 @@
   <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="42" height="42"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/>
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="42" height="42"/>
 </p>
 
-`Dynamics 365 CE` · `Power Apps` · `Power Automate` · `Power Pages` · `Dataverse` · `Azure Data Factory` · `Azure Functions` · `Logic Apps` · `Dual Write` · `PCF` · `CI/CD`
-
-### Certifications
-
-- Microsoft Certified: Power Platform Functional Consultant Associate (**PL-200**)
+`Dynamics 365 CE` · `Dataverse` · `Power Apps` · `Power Automate` · `Power Pages` · `PCF` · `Azure Functions` · `Logic Apps` · `Azure Data Factory` · `Dual Write` · `Azure DevOps` · `GitHub Actions`
 
 ---
 
